@@ -1,14 +1,5 @@
 version: '3.8'
 
-# ─────────────────────────────────────────────────────────────
-# FinFlow Pipeline — Apache Airflow + PostgreSQL
-# Pipeline de cotações financeiras com indicadores técnicos
-# ─────────────────────────────────────────────────────────────
-# Como usar:
-#   docker compose up -d
-#   Acesse: http://localhost:8080 (admin / admin)
-# ─────────────────────────────────────────────────────────────
-
 x-airflow-common: &airflow-common
   image: apache/airflow:2.8.1
   environment: &airflow-common-env
@@ -22,7 +13,7 @@ x-airflow-common: &airflow-common
     AIRFLOW__WEBSERVER__DEFAULT_UI_TIMEZONE: America/Sao_Paulo
     AIRFLOW__WEBSERVER__WEB_SERVER_WORKER_TIMEOUT: '300'
     AIRFLOW__WEBSERVER__WORKERS: '2'
-    _PIP_ADDITIONAL_REQUIREMENTS: 'yfinance pandas numpy psycopg2-binary pendulum'
+    _PIP_ADDITIONAL_REQUIREMENTS: 'pandas numpy psycopg2-binary pendulum requests'
   volumes:
     - ./dags:/opt/airflow/dags
     - ./logs:/opt/airflow/logs
