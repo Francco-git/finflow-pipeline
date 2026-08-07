@@ -188,7 +188,7 @@ finflow-pipeline/
 
 ## 🎬 Vídeo Pitch
 
-[Link do vídeo no Google Drive/YouTube]
+https://drive.google.com/file/d/12fxzTJTYfsxKtAMH9WRkacTBtUyBRpSu/view?usp=drive_link
 
 ---
 
